@@ -68,7 +68,7 @@ flowchart LR
 
 **In-app notifications across three products.** A new in-app channel in the shared messaging hub (OAuth client-credentials tokens), hub-first delivery with a database fallback, role-aware deep links that open the exact record, and one config-driven host rule validated per environment.
 
-**Also shipped:** an asynchronous reporting platform (scheduled reports, 300k+ row Excel exports), a legacy WebForms refactor into a tested service layer, bidirectional sync pipelines (ADF + Functions), an access-control and license-plate-recognition system (controllers scaled to 100,000 cards), a community web platform taken to GA, payroll modernization from batch to event-driven sync, and utility KPI apps that cut human errors by 80%.
+**Also shipped:** an asynchronous reporting platform (scheduled reports, 300k+ row Excel exports), a legacy WebForms refactor into a tested service layer, bidirectional sync pipelines (ADF + Functions), an access-control and license-plate-recognition system (controllers scaled to 100,000 cards), a community web platform taken to GA, and utility KPI apps that cut human errors by 80%.
 
 ### Toolbox
 
