@@ -1,13 +1,13 @@
 ## Hi, I'm Iván Padrón 👋
 
-**Senior backend engineer, 8+ years in C#, .NET, SQL Server and Azure. Specialized in APIs, integrations and event-driven systems.**
+**Senior .NET engineer, 17+ years of professional experience with C#, .NET and SQL Server. Specialized in APIs, integrations and event-driven systems on Azure.**
 
-📍 Dominican Republic · Remote · English (B2 - intermediate) · Spanish (native)
+📍 Dominican Republic · Remote · English (B2 - Upper Intermediate) · Spanish (native)
 🌐 CV: [EN](https://github.com/Dustman001/Dustman001/blob/main/EN.pdf) / [ES](https://github.com/Dustman001/Dustman001/blob/main/ES.pdf) · 🌐 [Portfolio](https://dustman001.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/ivan-amado-padron-perez-39474574) · ✉️ dustman01@gmail.com
 
 ---
 
-**2022–2026, one property-tech client:** 1,600+ commits · 30+ repositories · ~450 work items · top contributor to its main web app.
+**2022–2026, one property-tech client:** 1,600+ commits · 30+ repositories · ~450 work items · top contributor to its main web app · team lead of its new data platform (4 developers).
 
 ### What I build
 
@@ -29,7 +29,7 @@ flowchart LR
 
 **CDC event system.** A timer-triggered Azure Functions listener reads SQL Server CDC tables in every client database and publishes "entity changed" events to Event Hub. LSN checkpoints stop duplicate processing, batch sizes are configurable, and Kubernetes health probes restart a stuck listener.
 
-On the consumer side I made delivery loss-proof. Fast exponential-backoff retries are backed by a retry ceiling stored in SQL that survives instance restarts. Events that keep failing are dead-lettered with replay context, every write is deduplicated by LSN, and a transactional outbox commits the processed record and its outgoing event together. All per-event state is scoped by tenant, since two client databases can emit the same LSN. Testing end to end with real QA data then exposed six defects that had all looked like success, and I fixed them.
+On the consumer side I made delivery fault-tolerant and idempotent. Fast exponential-backoff retries are backed by a retry ceiling stored in SQL that survives instance restarts. Events that keep failing are dead-lettered with replay context, every write is deduplicated by LSN, and a transactional outbox commits the processed record and its outgoing event together. All per-event state is scoped by tenant, since two client databases can emit the same LSN. Testing end to end with real QA data then exposed six defects that had all looked like success, and I fixed them.
 
 ```mermaid
 flowchart LR
@@ -69,6 +69,11 @@ flowchart LR
 **In-app notifications across three products.** A new in-app channel in the shared messaging hub (OAuth client-credentials tokens), hub-first delivery with a database fallback, role-aware deep links that open the exact record, and one config-driven host rule validated per environment.
 
 **Also shipped:** an asynchronous reporting platform (scheduled reports, 300k+ row Excel exports), a legacy WebForms refactor into a tested service layer, bidirectional sync pipelines (ADF + Functions), an access-control and license-plate-recognition system (controllers scaled to 100,000 cards), a community web platform taken to GA, and utility KPI apps that cut human errors by 80%.
+
+### Personal projects
+
+- **[InterviewTutorAI](https://github.com/Dustman001/InterviewTutorAI)**: an AI mock-interview app with a Microsoft Agent Framework agent and a custom MCP server that tracks progress. .NET 10, Next.js, Azure Speech.
+- **[Investigator](https://github.com/Dustman001/Robotix-Hackathon)**: an AI reviewer of scientific papers (Python, LangGraph). Code verifies every citation and recomputes reported figures from the data, so each finding traces back to its source. 500+ automated tests.
 
 ### Toolbox
 
