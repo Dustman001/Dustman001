@@ -2,12 +2,12 @@
 
 **Senior .NET engineer, 17+ years of professional experience with C#, .NET and SQL Server. Specialized in APIs, integrations and event-driven systems on Azure.**
 
-📍 Dominican Republic · Remote · English (B2 - Upper Intermediate) · Spanish (native)
+📍 Dominican Republic · Remote · English (C2 in reading and listening, EF SET 74/100) · Spanish (native)
 🌐 CV: [EN](https://github.com/Dustman001/Dustman001/blob/main/EN.pdf) / [ES](https://github.com/Dustman001/Dustman001/blob/main/ES.pdf) · 🌐 [Portfolio](https://dustman001.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/ivan-amado-padron-perez-39474574) · ✉️ dustman01@gmail.com
 
 ---
 
-**2022–2026, one property-tech client:** 1,600+ commits · 30+ repositories · ~450 work items · top contributor to its main web app · owned its new data platform and led its team of 4 developers.
+**2022–2026, one client, FRONTSTEPS (SaaS for managing US communities):** 1,600+ commits · 30+ repositories · ~450 work items · top contributor to its main web app · owned its new data platform and led its team of 4 developers.
 
 ### What I build
 
