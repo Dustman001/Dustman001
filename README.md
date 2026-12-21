@@ -7,7 +7,7 @@
 
 ---
 
-**2022–2026, one property-tech client:** 1,600+ commits · 30+ repositories · ~450 work items · top contributor to its main web app · team lead of its new data platform (4 developers).
+**2022–2026, one property-tech client:** 1,600+ commits · 30+ repositories · ~450 work items · top contributor to its main web app · owned its new data platform and led its team of 4 developers.
 
 ### What I build
 
