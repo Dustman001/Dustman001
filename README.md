@@ -68,7 +68,7 @@ flowchart LR
 
 **In-app notifications across three products.** A new in-app channel in the shared messaging hub (OAuth client-credentials tokens), hub-first delivery with a database fallback, role-aware deep links that open the exact record, and one config-driven host rule validated per environment.
 
-**Also shipped:** an asynchronous reporting platform (scheduled reports, 300k+ row Excel exports), a legacy WebForms refactor into a tested service layer, bidirectional sync pipelines (ADF + Functions), an access-control and license-plate-recognition system (controllers scaled to 100,000 cards), a community web platform taken to GA, and utility KPI apps that cut human errors by 80%.
+**Also shipped:** an asynchronous reporting platform (scheduled reports, 300k+ row Excel exports), a legacy WebForms refactor into a tested service layer, bidirectional sync pipelines (ADF + Functions), an access-control and license-plate-recognition system (V1000 access-controller software extended to 100,000 cards), a community web platform taken to GA, and utility KPI apps that cut human errors by 80%.
 
 ### Personal projects
 
@@ -91,4 +91,4 @@ flowchart LR
 - **Azure:** Functions, Service Bus, Event Hubs, Data Factory, Key Vault, Application Insights, Azure DevOps
 - **Data:** SQL Server, CDC, Cosmos DB, PostgreSQL, Redis
 - **Architecture:** event-driven, microservices, serverless, transactional outbox, idempotent messaging, CQRS, DDD, TDD
-- **AI tooling:** Claude Code, RAG, MCP
+- **AI tooling:** Claude Code, MCP
